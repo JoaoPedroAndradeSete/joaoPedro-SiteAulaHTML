@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/*centralizar o site*/
+.container {
+  width: 80%;
+  margin: auto;
+}
+.navbar-topo {
+    
+    background-color: crimson;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    padding: 0px 40px;
+    justify-content: space-between;
+}
+
+
+.conteudo {
+  display: flex; /*ativa o flexbox*/
+}
+
+
+main {
+  flex: 4;
+  background-color: white;
+  display: flex;
+}
+
+footer {
+  background-color: crimson;
+  color: blanchedalmond;
+  text-align: center;
+}
+
+
+main,
+footer {
+  padding: 20px;
+}
+
+section {
+  padding: 10px;
+  width: 80%;
+  text-align: justify;
+}
+
+aside {
+  background-color: gold;
+  padding: 10px;
+  width: 20%;
+  margin-left: 20px;
+}
+
+header .logo {
+  flex: 1;
+  width: 30%;
+  margin-right: 10px;
+}
+header .titulo {
+  color: gold;
+  width: 50%;
+}
+header .logo img {
+  width: 75px;
+}
+.menu-topo{
+    flex: 1;
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    font-size: 22px;
+}
+
+.menu-topo a{
+    padding: 25px;
+    border: 1px solid black;
+    flex: 1;
+    display: block;
+    background-color: gold;
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.menu-topo a:hover{
+    color:blue;
+}
+.menu-lateral li{
+    color:gold;
+    border-bottom: 1px solid white ;
+}
+
+.menu-lateral ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.menu-lateral {
+  flex: 1;
+  background-color: crimson;
+}
+.menu-lateral a{
+    color:white;
+    display: block;
+    padding: 10px;
+    background-color: gold;
+    text-decoration: none;
+}
+.menu-lateral a:hover{
+    background-color: rgb(147, 125, 0);
+}
+body :hover {
+    rotate: 5deg;
+    background-size: contain;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZpH2Ns8UBDMJRfupWShctCOpTQOgl104_-sphrfk3Y8SjxsM_ssr2P1a4v62TmvcQG0Sn_99vtwLg-8qM8cjad0VAtK-w7ZeMXUn1GUGCew&s=10);
+}
