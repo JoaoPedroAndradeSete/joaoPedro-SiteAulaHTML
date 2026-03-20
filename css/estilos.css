@@ -135,13 +135,13 @@ header .logo img {
 .menu-lateral a:hover{
     background-color: rgb(147, 125, 0);
 }
-/*
+
 body :hover {
     rotate: 5deg;
     background-size: contain;
     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZpH2Ns8UBDMJRfupWShctCOpTQOgl104_-sphrfk3Y8SjxsM_ssr2P1a4v62TmvcQG0Sn_99vtwLg-8qM8cjad0VAtK-w7ZeMXUn1GUGCew&s=10);
 }
-*/
+
 .imagem {
       margin: 0% 40%;
 }
